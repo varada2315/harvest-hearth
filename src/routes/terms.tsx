@@ -4,8 +4,8 @@ import { Layout } from "../components/Layout";
 export const Route = createFileRoute("/terms")({
   head: () => ({
     meta: [
-      { title: "Terms of Service — Shree Dev Global" },
-      { name: "description", content: "Terms governing enquiries, quotations and trade with Shree Dev Global." },
+      { title: "Terms of Service — Shreedev Global LLP" },
+      { name: "description", content: "Terms governing enquiries, quotations and trade with Shreedev Global LLP." },
     ],
   }),
   component: TermsPage,
@@ -25,7 +25,7 @@ function TermsPage() {
           <div className="my-6 h-px w-20" style={{ background: "var(--bark)" }} />
           <div className="space-y-6 text-[16px] font-light leading-[1.9]">
             <p>
-              By engaging with Shree Dev Global for enquiries, quotations or orders, you agree to the
+              By engaging with Shreedev Global LLP for enquiries, quotations or orders, you agree to the
               following terms. They are intended to keep our trade simple, transparent and fair.
             </p>
             <h2 className="pt-4 font-serif text-2xl font-semibold">Quotations</h2>

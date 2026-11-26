@@ -8,7 +8,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-[1300px] gap-10 md:grid-cols-3">
         <div>
           <div className="font-serif text-2xl" style={{ color: "var(--saffron)" }}>
-            Shree Dev Global
+            Shreedev Global LLP
           </div>
           <p className="mt-2 font-serif text-[13px] italic" style={{ color: "var(--bark)" }}>
             Bridging Fields and Foreign Markets.
@@ -39,7 +39,7 @@ export function Footer() {
         className="mx-auto mt-10 max-w-[1300px] border-t pt-5 text-[11px]"
         style={{ borderColor: "rgba(122,79,44,0.3)", color: "var(--bark)" }}
       >
-        © {new Date().getFullYear()} Shree Dev Global. All Rights Reserved.
+        © {new Date().getFullYear()} Shreedev Global LLP. All Rights Reserved.
       </div>
     </footer>
   );

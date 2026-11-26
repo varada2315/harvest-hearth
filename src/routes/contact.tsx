@@ -12,11 +12,11 @@ import { Label } from "../components/ui/label";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact Us & Request Quote — Shree Dev Global" },
+      { title: "Contact Us & Request Quote — Shreedev Global LLP" },
       {
         name: "description",
         content:
-          "Get in touch with Shree Dev Global. Request a quote or ask details about our agricultural exports including fresh, dehydrated, and powdered onion, garlic, ginger, and green chilli.",
+          "Get in touch with Shreedev Global LLP. Request a quote or ask details about our agricultural exports including fresh, dehydrated, and powdered onion, garlic, ginger, and green chilli.",
       },
     ],
   }),
@@ -209,7 +209,7 @@ function ContactPage() {
             <div className="mt-12 p-6 rounded-[6px] border border-[rgba(122,79,44,0.15)] bg-[var(--parchment)]">
               <h4 className="font-serif text-[16px] font-semibold text-[var(--soil)] mb-3">📍 Export Office</h4>
               <p className="text-[13px] leading-relaxed text-[var(--bark)]">
-                Shree Dev Global<br />
+                Shreedev Global LLP<br />
                 Nashik, Maharashtra, India<br />
               </p>
             </div>

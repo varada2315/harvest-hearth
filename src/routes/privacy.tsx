@@ -4,8 +4,8 @@ import { Layout } from "../components/Layout";
 export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
-      { title: "Privacy Policy — Shree Dev Global" },
-      { name: "description", content: "How Shree Dev Global handles enquiries, contact details and partner information." },
+      { title: "Privacy Policy — Shreedev Global LLP" },
+      { name: "description", content: "How Shreedev Global LLP handles enquiries, contact details and partner information." },
     ],
   }),
   component: PrivacyPage,
@@ -25,7 +25,7 @@ function PrivacyPage() {
           <div className="my-6 h-px w-20" style={{ background: "var(--bark)" }} />
           <div className="space-y-6 text-[16px] font-light leading-[1.9]">
             <p>
-              Shree Dev Global respects the privacy of every buyer, partner and visitor. This policy
+              Shreedev Global LLP respects the privacy of every buyer, partner and visitor. This policy
               outlines what we collect, how it is used, and the choices available to you.
             </p>
             <h2 className="pt-4 font-serif text-2xl font-semibold">Information We Collect</h2>

@@ -6,11 +6,11 @@ import { TornDivider } from "../components/TornDivider";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "Our Story & Purpose — Shree Dev Global" },
+      { title: "Our Story & Purpose — Shreedev Global LLP" },
       {
         name: "description",
         content:
-          "Learn about Shree Dev Global's journey from India's agricultural heartlands to the global market, our core values, mission, and dedication to quality.",
+          "Learn about Shreedev Global LLP's journey from India's agricultural heartlands to the global market, our core values, mission, and dedication to quality.",
       },
     ],
   }),

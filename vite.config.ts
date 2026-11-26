@@ -14,14 +14,14 @@ export default defineConfig({
   },
   vite: {
     server: {
-      port: 8014,
-      host: true,
-      allowedHosts: ["het.cyberpunk.co.in"],
+      port: 3569,
+      host: "0.0.0.0",
+      allowedHosts: ["het.cyberpunk.co.in", "harvest.cyberpunk.co.in"],
     },
     preview: {
-      port: 8014,
-      host: true,
-      allowedHosts: ["het.cyberpunk.co.in"],
+      port: 3569,
+      host: "0.0.0.0",
+      allowedHosts: ["het.cyberpunk.co.in", "harvest.cyberpunk.co.in"],
     },
   },
 });

@@ -71,7 +71,7 @@ export function Navbar() {
       <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-4 md:px-12">
         <Link to="/" className="flex items-center gap-2" style={{ color: "var(--saffron)" }}>
           <WheatIcon className="h-6 w-6" />
-          <span className="font-serif text-[22px] font-semibold leading-none">Shree Dev Global</span>
+          <span className="font-serif text-[22px] font-semibold leading-none">Shreedev Global LLP</span>
         </Link>
         <nav className="hidden items-center gap-10 md:flex">
           {navLinks.map(({ label, to }) => (

@@ -3,7 +3,7 @@ const WHATSAPP_BASE = "https://wa.me/919665922656";
 export function FloatingWhatsApp() {
   return (
     <a
-      href={`${WHATSAPP_BASE}?text=${encodeURIComponent("Hi Shree Dev Global, I'd like to enquire about your products.")}`}
+      href={`${WHATSAPP_BASE}?text=${encodeURIComponent("Hi Shreedev Global LLP, I'd like to enquire about your products.")}`}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"

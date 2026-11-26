@@ -264,7 +264,7 @@ function AboutPreview() {
         </h2>
         <div className="mx-auto my-8 h-px w-20" style={{ background: "var(--bark)" }} />
         <p className="reveal max-w-[620px] mx-auto text-[17px] font-light leading-[1.8] text-[var(--soil)]">
-          Shree Dev Global began with a simple conviction: that the integrity of an Indian harvest deserves to travel the world intact. From the red soil of Maharashtra to the spice belts of Kerala, we partner with farmers who steward their land.
+          Shreedev Global LLP began with a simple conviction: that the integrity of an Indian harvest deserves to travel the world intact. From the red soil of Maharashtra to the spice belts of Kerala, we partner with farmers who steward their land.
         </p>
         <div className="mt-10">
           <Link

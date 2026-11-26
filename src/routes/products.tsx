@@ -6,7 +6,7 @@ import { TornDivider } from "../components/TornDivider";
 export const Route = createFileRoute("/products")({
   head: () => ({
     meta: [
-      { title: "Our Products & Export Catalog — Shree Dev Global" },
+      { title: "Our Products & Export Catalog — Shreedev Global LLP" },
       {
         name: "description",
         content:
